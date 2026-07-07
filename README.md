@@ -1,2 +1,2 @@
-# Movie_App
+# movie_app
 Movies App
